@@ -52,8 +52,6 @@ Welcome to the team! Here's what you need to know to get started:
 | ------------------------------------------------------------------------- | -------------------------------- | ------ |
 | [Gym+Coffee](https://github.com/QuickFind-Limited/GymPlusCoffee-Preview)  | https://gympluscoffee.com/       | Active |
 | [MeaghersPharmacy](https://github.com/QuickFind-Limited/MeaghersPharmacy) | https://www.meagherspharmacy.ie/ | Active |
-| [TravelPro](https://github.com/QuickFind-Limited/TravelProDemo)           | https://travelpro.com/           | Active |
-| [Columbia](https://github.com/QuickFind-Limited/Columbia)                 | https://www.columbia.edu/        | Active |
 
 ### Platform & Tools
 
